@@ -36,6 +36,7 @@ export function ProductOrderModal({
   const mainImage = product.images[activeImage] ?? product.images[0];
 
   function addToCart() {
+    if (!product) return;
     addItem({
       productId: product.id,
       name: product.name,

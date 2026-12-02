@@ -6,7 +6,6 @@ import {
   type CreateOrderInput,
 } from "@/lib/store";
 
-export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
   try {
